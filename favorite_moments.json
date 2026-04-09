@@ -1,0 +1,39 @@
+{
+  "favoriteMoments": [
+    {
+      "momentId": 1,
+      "title": "Zoro vs Mihawk",
+      "description": "The intense sword fight between Roronoa Zoro and Dracule Mihawk, showcasing Zoro's determination to become the world's greatest swordsman.",
+      "episode": "Season 1, Episode 5",
+      "whyFavorite": "Epic choreography and emotional depth that captures Zoro's unbreakable will."
+    },
+    {
+      "momentId": 2,
+      "title": "Nami Asks Luffy for Help",
+      "description": "Nami breaks down and finally asks Luffy to help her free her village from Arlong's tyranny with the iconic line 'Help me'.",
+      "episode": "Season 1, Episode 8",
+      "whyFavorite": "Heart-wrenching emotional peak that shows the crew's growing bond and Nami's vulnerability."
+    },
+    {
+      "momentId": 3,
+      "title": "The Cast Off Ceremony / Barrel Scene",
+      "description": "The Straw Hats stand on barrels, declare their dreams, and officially set sail together after defeating Arlong.",
+      "episode": "Season 1, Episode 8",
+      "whyFavorite": "Perfect emotional ending to Season 1, symbolizing friendship, dreams, and the start of their grand adventure."
+    },
+    {
+      "momentId": 4,
+      "title": "Luffy vs Arlong",
+      "description": "Luffy's fierce battle against Arlong to protect Nami and Coco Village, pushing his limits with stretching powers and raw determination.",
+      "episode": "Season 1, Episode 8",
+      "whyFavorite": "High-stakes action combined with powerful themes of friendship and freedom."
+    },
+    {
+      "momentId": 5,
+      "title": "Shanks Saves Young Luffy from the Sea King",
+      "description": "Shanks scares off the massive Sea King to protect young Luffy, then loses his arm in the process while giving Luffy his iconic straw hat.",
+      "episode": "Season 1, Episode 1",
+      "whyFavorite": "Iconic origin moment that defines Luffy's dream and the bond with his idol Shanks."
+    }
+  ]
+}
