@@ -2,38 +2,38 @@
   "favoriteMoments": [
     {
       "momentId": 1,
-      "title": "Zoro vs Mihawk",
-      "description": "The intense sword fight between Roronoa Zoro and Dracule Mihawk, showcasing Zoro's determination to become the world's greatest swordsman.",
-      "episode": "Season 1, Episode 5",
-      "whyFavorite": "Epic choreography and emotional depth that captures Zoro's unbreakable will."
+      "title": "Shanks Saves Young Luffy",
+      "description": "Shanks scares away the Sea King to protect young Luffy and loses his arm in the process, then gives Luffy his straw hat.",
+      "episode": "Season 1, Episode 1",
+      "whyFavorite": "Iconic origin moment that defines Luffy's dream and his bond with Shanks."
     },
     {
       "momentId": 2,
-      "title": "Nami Asks Luffy for Help",
-      "description": "Nami breaks down and finally asks Luffy to help her free her village from Arlong's tyranny with the iconic line 'Help me'.",
-      "episode": "Season 1, Episode 8",
-      "whyFavorite": "Heart-wrenching emotional peak that shows the crew's growing bond and Nami's vulnerability."
+      "title": "Zoro vs Mihawk",
+      "description": "The intense and emotional sword duel between Roronoa Zoro and Dracule Mihawk, highlighting Zoro's unbreakable determination.",
+      "episode": "Season 1, Episode 5",
+      "whyFavorite": "Stunning choreography and deep emotional impact that perfectly captures Zoro's ambition."
     },
     {
       "momentId": 3,
-      "title": "The Cast Off Ceremony / Barrel Scene",
-      "description": "The Straw Hats stand on barrels, declare their dreams, and officially set sail together after defeating Arlong.",
+      "title": "Nami Asks Luffy for Help",
+      "description": "Nami finally breaks down in tears and asks Luffy to help her free her village from Arlong with the line 'Help me'.",
       "episode": "Season 1, Episode 8",
-      "whyFavorite": "Perfect emotional ending to Season 1, symbolizing friendship, dreams, and the start of their grand adventure."
+      "whyFavorite": "Powerful emotional peak showing vulnerability, trust, and the growing bond of the crew."
     },
     {
       "momentId": 4,
-      "title": "Luffy vs Arlong",
-      "description": "Luffy's fierce battle against Arlong to protect Nami and Coco Village, pushing his limits with stretching powers and raw determination.",
-      "episode": "Season 1, Episode 8",
-      "whyFavorite": "High-stakes action combined with powerful themes of friendship and freedom."
+      "title": "Luffy Sings Binks' Brew to Laboon",
+      "description": "Luffy joyfully sings the pirate song 'Binks' Brew' inside Laboon to cheer up the giant whale and free his swallowed crew.",
+      "episode": "Season 2, Episode 2",
+      "whyFavorite": "Heartwarming, fun, and unique live-action moment that perfectly shows Luffy's pure-hearted personality."
     },
     {
       "momentId": 5,
-      "title": "Shanks Saves Young Luffy from the Sea King",
-      "description": "Shanks scares off the massive Sea King to protect young Luffy, then loses his arm in the process while giving Luffy his iconic straw hat.",
-      "episode": "Season 1, Episode 1",
-      "whyFavorite": "Iconic origin moment that defines Luffy's dream and the bond with his idol Shanks."
+      "title": "Chopper Sees the Cherry Blossoms",
+      "description": "Emotional climax on Drum Island where Chopper finally witnesses the pink cherry blossoms falling, fulfilling Dr. Hiriluk's dream.",
+      "episode": "Season 2, Episode 8",
+      "whyFavorite": "Beautiful and tear-jerking scene that highlights friendship, loss, and hope — one of the most touching moments in Season 2."
     }
   ]
 }
